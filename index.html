@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f2f5f8">
+  <title>NEARBY — проверка доступа</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="test.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="brand">NEARBY · ТЕСТ ДОСТУПА</p>
+    <h1>Тестовая страница открылась</h1>
+    <p>Откройте эту страницу на iPhone с выключенным VPN.</p>
+    <dl aria-live="polite" aria-atomic="true">
+      <div><dt>Страница</dt><dd class="ok">Загружена</dd></div>
+      <div><dt>Оформление</dt><dd id="css">Проверяется…</dd></div>
+      <div><dt>JavaScript</dt><dd id="js">Ожидается…</dd></div>
+      <div><dt>Тестовый JSON-файл</dt><dd id="json">Ожидается…</dd></div>
+    </dl>
+    <p id="summary" role="status">Если проверки не завершатся, пришлите снимок этого экрана.</p>
+    <button id="copy" type="button" disabled>Скопировать результат</button>
+    <textarea id="result" rows="8" readonly aria-label="Результат проверки" hidden></textarea>
+    <p class="note">Отдельная тестовая страница на GitHub Pages. Каталог и данные NEARBY здесь не размещены. Запросов к Render нет.</p>
+    <p class="note">VPN отключите вручную: страница не определяет, включён ли он. Код теста: <span id="test-id">nearby-access-20261203-v1</span>.</p>
+    <noscript><p>JavaScript выключен или не загрузился. Сам факт появления этой страницы подтверждает загрузку HTML.</p></noscript>
+  </main>
+</body>
+</html>

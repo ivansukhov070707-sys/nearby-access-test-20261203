@@ -1,0 +1,19 @@
+:root { --asset-check: loaded; color-scheme: light; font-family: system-ui, -apple-system, sans-serif; color: #17212b; background: #f2f5f8; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 1.25rem 1rem; font-size: 1rem; line-height: 1.5; }
+main { max-width: 34rem; margin: 0 auto; padding: 1.5rem; border: 1px solid #d5dee6; border-radius: 1rem; background: #fff; }
+.brand { margin: 0 0 1rem; color: #435568; font-size: .875rem; font-weight: 700; letter-spacing: .03em; }
+h1 { margin: 0 0 1rem; font-size: 1.8rem; line-height: 1.2; }
+p { margin: 0 0 1rem; }
+dl { margin: 1.5rem 0; }
+dl > div { padding: .75rem 0; border-bottom: 1px solid #e3e9ee; }
+dt { font-weight: 600; }
+dd { margin: .2rem 0 0; color: #46596c; overflow-wrap: anywhere; }
+.ok { color: #15673a; font-weight: 600; }
+.error { color: #a32020; font-weight: 600; }
+button { width: 100%; min-height: 3rem; padding: .75rem 1rem; border: 0; border-radius: .6rem; font: inherit; font-weight: 600; background: #174e34; color: #fff; cursor: pointer; }
+button:disabled { background: #657587; cursor: wait; }
+button:focus-visible, textarea:focus-visible { outline: 3px solid #2878c6; outline-offset: 3px; }
+textarea { display: block; width: 100%; margin-top: 1rem; padding: .75rem; border: 1px solid #9cacba; border-radius: .5rem; font: inherit; font-size: 1rem; }
+textarea[hidden] { display: none; }
+.note { margin: 1rem 0 0; color: #4b5c6e; font-size: .875rem; overflow-wrap: anywhere; }
