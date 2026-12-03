@@ -7,26 +7,35 @@
   <meta name="theme-color" content="#f2f5f8">
   <title>NEARBY — проверка доступа</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css">
-  <script src="test.js" defer></script>
+  <link id="test-css" rel="stylesheet" href="style.css?v=2" onload="this.dataset.assetState='loaded'" onerror="this.dataset.assetState='failed'">
+  <script src="test-v2.js" defer></script>
 </head>
 <body>
   <main>
     <p class="brand">NEARBY · ТЕСТ ДОСТУПА</p>
-    <h1>Тестовая страница открылась</h1>
+    <h1>Проверка сайта, API и фото</h1>
     <p>Откройте эту страницу на iPhone с выключенным VPN.</p>
     <dl aria-live="polite" aria-atomic="true">
       <div><dt>Страница</dt><dd class="ok">Загружена</dd></div>
       <div><dt>Оформление</dt><dd id="css">Проверяется…</dd></div>
       <div><dt>JavaScript</dt><dd id="js">Ожидается…</dd></div>
       <div><dt>Тестовый JSON-файл</dt><dd id="json">Ожидается…</dd></div>
+      <div><dt>Серверный API · Supabase</dt><dd id="api">Ожидается…</dd></div>
+      <div><dt>Фото · Supabase Storage</dt><dd id="photo">Ожидается…</dd></div>
     </dl>
+    <figure id="photo-figure" hidden>
+      <img id="test-photo" alt="Тестовое фото: набережная парка Фили">
+      <figcaption>Фото: Parkfili, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D0%A4%D0%B8%D0%BB%D0%B8.jpg" rel="noreferrer">Источник</a>. Без изменений.</figcaption>
+    </figure>
     <p id="summary" role="status">Если проверки не завершатся, пришлите снимок этого экрана.</p>
     <button id="copy" type="button" disabled>Скопировать результат</button>
+    <button id="retry" type="button" disabled>Повторить проверки</button>
     <textarea id="result" rows="8" readonly aria-label="Результат проверки" hidden></textarea>
-    <p class="note">Отдельная тестовая страница на GitHub Pages. Каталог и данные NEARBY здесь не размещены. Запросов к Render нет.</p>
-    <p class="note">VPN отключите вручную: страница не определяет, включён ли он. Код теста: <span id="test-id">nearby-access-20261203-v1</span>.</p>
+    <p class="note">Страница: GitHub Pages. Тестовый API: Supabase Edge Functions. Фото: отдельный тестовый bucket Supabase Storage. Запросов к Render нет.</p>
+    <p class="note">Это проверка связи с кандидатом на размещение. Текущий Python/FastAPI потребует отдельной адаптации; работа всего NEARBY и нагрузка этим тестом не подтверждаются. Каталог и данные не переносились.</p>
+    <p class="note">VPN отключите вручную: страница не определяет, включён ли он. Код теста: <span id="test-id">nearby-access-20261203-v2</span>.</p>
     <noscript><p>JavaScript выключен или не загрузился. Сам факт появления этой страницы подтверждает загрузку HTML.</p></noscript>
   </main>
+  <span id="css-probe" aria-hidden="true"></span>
 </body>
 </html>

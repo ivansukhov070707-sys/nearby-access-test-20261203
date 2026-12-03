@@ -17,3 +17,10 @@ button:focus-visible, textarea:focus-visible { outline: 3px solid #2878c6; outli
 textarea { display: block; width: 100%; margin-top: 1rem; padding: .75rem; border: 1px solid #9cacba; border-radius: .5rem; font: inherit; font-size: 1rem; }
 textarea[hidden] { display: none; }
 .note { margin: 1rem 0 0; color: #4b5c6e; font-size: .875rem; overflow-wrap: anywhere; }
+#css-probe { display: block; position: absolute; left: -10000px; top: 0; width: 37px; height: 29px; visibility: hidden; pointer-events: none; }
+figure { margin: 1rem 0; }
+figure[hidden] { display: none; }
+figure img { display: block; width: 100%; height: auto; border-radius: .5rem; }
+figcaption { margin-top: .5rem; font-size: .875rem; color: #4b5c6e; }
+a { color: #1d5e9f; }
+#retry { margin-top: .75rem; background: #e7eef4; color: #17212b; }
